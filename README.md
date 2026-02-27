@@ -17,7 +17,6 @@ I like to think of my work and hobbies as connected threads: science, art, welln
 
 ### Find me around the web 🌍
 
-📬 [Substack](https://substack.com/@ronjalogia?utm_campaign=profile&utm_medium=profile-page)  
 💼 [LinkedIn](www.linkedin.com/in/ronja-heikkinen-847716226)  
 📚 [Google Scholar](https://scholar.google.com/citations?user=2y6nPSQAAAAJ&hl=fi&oi=ao)  
 
